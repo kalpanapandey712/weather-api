@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherPro - Advanced Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-cloud-sun"></i> WeatherPro</h1>
+            <p class="tagline">Your comprehensive weather forecasting solution</p>
+        </header>
+        
+        <div class="search-container">
+            <div class="location-selectors">
+                <div class="input-group">
+                    <label for="country-select">Country:</label>
+                    <select id="country-select">
+                        <option value="">Select Country</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="city-select">City:</label>
+                    <select id="city-select" disabled>
+                        <option value="">Select City</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="search-actions">
+                <button class="search-btn"><i class="fas fa-search"></i> Get Weather</button>
+                <button class="location-btn"><i class="fas fa-location-arrow"></i> My Location</button>
+                <button class="unit-toggle"><i class="fas fa-temperature-low"></i> Switch to °F</button>
+            </div>
+        </div>
+        
+        <div class="loading">
+            <div class="spinner"></div>
+            <p>Fetching weather data...</p>
+        </div>
+        
+        <div class="error-message">
+            <p>Unable to fetch weather data. Please try again.</p>
+        </div>
+        
+        <div class="main-content">
+            <section class="current-weather">
+                <h2 class="city-name">City, Country</h2>
+                <p class="date-time">Monday, January 1, 2023 | 12:00 PM</p>
+                <div class="weather-icon">
+                    <i class="fas fa-sun"></i>
+                </div>
+                <div class="temperature">25°C</div>
+                <div class="description">Clear sky</div>
+                
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <i class="fas fa-tint"></i>
+                        <span>Humidity</span>
+                        <span class="humidity">65%</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-wind"></i>
+                        <span>Wind Speed</span>
+                        <span class="wind-speed">5.5 m/s</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-temperature-high"></i>
+                        <span>Feels Like</span>
+                        <span class="feels-like">26°C</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-compress-alt"></i>
+                        <span>Pressure</span>
+                        <span class="pressure">1015 hPa</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-sun"></i>
+                        <span>Sunrise</span>
+                        <span class="sunrise">6:45 AM</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-moon"></i>
+                        <span>Sunset</span>
+                        <span class="sunset">6:30 PM</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="forecast-section">
+                <h2>10-Day Forecast</h2>
+                <div class="forecast-container">
+                    <!-- Forecast days will be populated by JavaScript -->
+                </div>
+            </section>
+        </div>
+        
+        <section class="news-section">
+            <h2>Weather News</h2>
+            <div class="news-container">
+                <!-- News articles will be populated by JavaScript -->
+            </div>
+        </section>
+        
+        <section class="history-section">
+            <h2>Search History</h2>
+            <div class="history-container">
+                <!-- History items will be populated by JavaScript -->
+            </div>
+        </section>
+        
+        <footer>
+            <p>Powered by OpenWeatherMap API | &copy; 2023 WeatherPro App</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
